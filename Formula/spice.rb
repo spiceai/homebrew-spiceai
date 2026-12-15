@@ -1,13 +1,13 @@
 $pkg = "github.com/spiceai/spiceai"
-$darwin_aarch64_sha256 = "e5f602876715b5927374c2a59d6add4e52c674d11a0d0248f1d0daa1a4cee08b"
-$linux_x86_64_sha256 = "53a032cc78d49225940f7cfca30cc66df745a5c698550581c3a7143e7f477772"
-$linux_aarch64_sha256 = "1a465e5e7b06862f70d897896e13cf539c87bf4132f1ac483999a07567b44698"
+$darwin_aarch64_sha256 = "c061eebb2a0814b5172927bfaf8f290816f7f7fb58b596724bf3949398dc45a2"
+$linux_x86_64_sha256 = "b5fd0fa68175ff0804f0a6b97ba73f8e7847cf20cbfff8429386af308df14023"
+$linux_aarch64_sha256 = "bb93e6025bc22a4789cf6241e6ea727e02ab469f0cc607b9e732b55dfd2ad495"
 
 class Spice < Formula
   desc "Spice.ai CLI"
   homepage "https://#{$pkg}"
   url "https://#{$pkg}"
-  version "v2.4.3"
+  version "v2.4.4"
   revision 1
 
   os = `uname`.strip.downcase
