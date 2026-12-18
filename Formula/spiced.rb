@@ -1,13 +1,13 @@
 $pkg = "github.com/spiceai/spiceai"
-$darwin_aarch64_sha256 = "cd04f1900d5a0c7a6c9946ab55ffbbb65f33e5564100286bece6b13a13d3d8e2"
-$linux_x86_64_sha256 = "8b394694b1f91a90a6f933600bf52832ae793118328df5b5faa2b519ba8d091f"
-$linux_aarch64_sha256 = "a31af19780d9c05a03eb97e0dd647f723750b9473edec6d8226f6a40713b3185"
+$darwin_aarch64_sha256 = "f96d8f310dd0851c07c6975850df30d7fd1db1d3e1bbc0fbc0b535ee6199f65b"
+$linux_x86_64_sha256 = "7accf59a7d6091d849af4559163258661057ab2cb70bc8463eb1cc2d2997e284"
+$linux_aarch64_sha256 = "3dd23ecdffbe081b34bd5bdd70a6786fb624265addcc8ff83d074d2303be3fb6"
 
 class Spiced < Formula
   desc "A unified SQL query interface and portable runtime to locally materialize, accelerate, and query data tables sourced from any database, data warehouse, or data lake."
   homepage "https://#{$pkg}"
   url "https://#{$pkg}"
-  version "v2.4.3"
+  version "v2.4.5"
   revision 1
 
   os = `uname`.strip.downcase
